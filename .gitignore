@@ -1,0 +1,12 @@
+# Local configuration with sensitive targets/waivers/SMTP settings
+config/Settings.psd1
+
+# Generated runtime reports and evidence
+output/
+*.log
+*.tmp
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
